@@ -1,6 +1,6 @@
-内存布局
-xcrun  -sdk  iphoneos  clang  -arch  arm64  -rewrite-objc main.m -o main.cpp  
-还原成cpp代码  
+内存布局  
+用命令 xcrun  -sdk  iphoneos  clang  -arch  arm64  -rewrite-objc main.m -o main.cpp  
+把oc代码还原成cpp代码  
 注意这里要指定iphoneos 
 还原成cpp内部结构是这样的   
 struct NSObject_IMPL {  
