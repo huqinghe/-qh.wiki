@@ -1,4 +1,4 @@
-内存布局  
+一个object占用多少内存？ 
 用命令 xcrun  -sdk  iphoneos  clang  -arch  arm64  -rewrite-objc main.m -o main.cpp  
 把oc代码还原成cpp代码  
 注意这里要指定iphoneos 
@@ -11,7 +11,8 @@ struct NSObject_IMPL {
 
 
 NSObject *obj = [[NSObject alloc] init];  
-obj指向isa占用的内存  
+obj指向哪里？
+obj指向isa的地址 因为isa在内存中第一个布局的成员变量  
 
 size_t size =  class_getInstanceSize([NSObject class]);//isa占用的内存. 
 NSLog(@"%zu",size);  
