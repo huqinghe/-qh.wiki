@@ -20,4 +20,4 @@ size_t mc =  malloc_size((__bridge const void *)(obj));//整个obj占用的内�
 NSLog(@"%zu",mc);  
 
 如何证明这是对的？  
-memory ready 内存地址 查看即可. 
+桥接城 NSObject_IMPL 对象 p命令 打印出来就可以
