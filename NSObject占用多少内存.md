@@ -16,3 +16,6 @@ struct NSObject_IMPL {
 *  NSLog(@"%zu",size);
 *  size_t mc =  malloc_size((__bridge const void *)(obj));//整个obj占用的内存
 *  NSLog(@"%zu",mc);
+
+如何证明这是对的？
+memory ready 内存地址 查看即可
