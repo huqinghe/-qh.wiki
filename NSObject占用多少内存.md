@@ -12,7 +12,7 @@ struct NSObject_IMPL {
 * NSObject *obj = [[NSObject alloc] init];
 * obj指向isa占用的内存
 
- size_t size =  class_getInstanceSize([NSObject class]);//isa占用的内存
- NSLog(@"%zu",size);
- size_t mc =  malloc_size((__bridge const void *)(obj));//整个obj占用的内存
- NSLog(@"%zu",mc);
+*  size_t size =  class_getInstanceSize([NSObject class]);//isa占用的内存
+*  NSLog(@"%zu",size);
+*  size_t mc =  malloc_size((__bridge const void *)(obj));//整个obj占用的内存
+*  NSLog(@"%zu",mc);
