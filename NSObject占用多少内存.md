@@ -1,7 +1,8 @@
 内存布局
 xcrun  -sdk  iphoneos  clang  -arch  arm64  -rewrite-objc main.m -o main.cpp  
 还原成cpp代码  
-注意这里要指定iphoneos  
+注意这里要指定iphoneos 
+还原成cpp内部结构是这样的   
 struct NSObject_IMPL {  
     Class isa;  
 };  
@@ -9,13 +10,13 @@ struct NSObject_IMPL {
 理论上说 class 是指针所以是8个字节（64位）【32位 4个字节】   但是iOS内存对齐占用16个字节
 
 
-* NSObject *obj = [[NSObject alloc] init];
-* obj指向isa占用的内存
+NSObject *obj = [[NSObject alloc] init];  
+obj指向isa占用的内存  
 
-*  size_t size =  class_getInstanceSize([NSObject class]);//isa占用的内存
-*  NSLog(@"%zu",size);
-*  size_t mc =  malloc_size((__bridge const void *)(obj));//整个obj占用的内存
-*  NSLog(@"%zu",mc);
+size_t size =  class_getInstanceSize([NSObject class]);//isa占用的内存. 
+NSLog(@"%zu",size);  
+size_t mc =  malloc_size((__bridge const void *)(obj));//整个obj占用的内存. 
+NSLog(@"%zu",mc);  
 
-如何证明这是对的？
-memory ready 内存地址 查看即可
+如何证明这是对的？  
+memory ready 内存地址 查看即可. 
