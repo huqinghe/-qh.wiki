@@ -6,7 +6,7 @@ struct NSObject_IMPL {
     Class isa;
 };
 
-class 是指针所以是8个字节（64位）【32位 4个字节】   
+理论上说 class 是指针所以是8个字节（64位）【32位 4个字节】   但是iOS内存对齐占用16个字节
 
 
 * NSObject *obj = [[NSObject alloc] init];
