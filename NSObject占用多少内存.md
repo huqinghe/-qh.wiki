@@ -20,4 +20,4 @@ size_t mc =  malloc_size((__bridge const void *)(obj));//整个obj占用的内�
 NSLog(@"%zu",mc);  
 
 如何证明这是对的？  
-桥接城 NSObject_IMPL 对象 p命令 打印出来就可以
+桥接城 NSObject_IMPL结构体 p命令 打印出来就可以
