@@ -1,1 +1,2 @@
-Welcome to the -qh wiki!
+xcrun  -sdk  iphoneos  clang  -arch  arm64  -rewrite-objc main.m -o main.cpp
+还原成cpp代码
