@@ -36,3 +36,7 @@ struct __test_block_impl_0 {
 全局变量：直接捕获  
 封装了 1)函数指针 2)block的大小 3)参数    
 二）block类型  
+1) gloaBlock 没有访问auto变量  
+2）stackBlock 访问了auto变量  
+3）mallocBlock stackBlock copy 之后  
+
