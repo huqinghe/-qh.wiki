@@ -15,6 +15,21 @@ struct __main_block_impl_0 {
     struct __block_impl impl;  
     struct __main_block_desc_0* Desc;  
     int age;  
-};  
+};    
+
+struct __test_block_impl_0 {
+  struct __block_impl impl;
+  struct __test_block_desc_0* Desc;
+  int age;
+  int *height;
+  __test_block_impl_0(void *fp, struct __test_block_desc_0 *desc, int _age, int *_height, int flags=0) ://这里捕获变量 age(_age), height(_height) {
+    impl.isa = &_NSConcreteStackBlock;
+    impl.Flags = flags;
+    impl.FuncPtr = fp;
+    Desc = desc;
+  }
+};
+
+
 封装了 1)函数指针 2)block的大小 3)参数    
 
