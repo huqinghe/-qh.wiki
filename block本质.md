@@ -16,5 +16,5 @@ struct __main_block_impl_0 {
     struct __main_block_desc_0* Desc;  
     int age;  
 };  
-封装了函数指针 block的大小（用sizeof（）计算出来的）  
+封装了 1)函数指针 2)block的大小 3)参数    
 
