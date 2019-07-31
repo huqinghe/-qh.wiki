@@ -1,4 +1,5 @@
 转化成cpp代码的block  
+一）block 捕获变量  
 struct __main_block_desc_0 {  
     size_t reserved;  
     size_t Block_size;//结构体有多大    
@@ -34,3 +35,4 @@ struct __test_block_impl_0 {
 ---------|局部变量：静态指针传递  
 全局变量：直接捕获  
 封装了 1)函数指针 2)block的大小 3)参数    
+二）block类型  
