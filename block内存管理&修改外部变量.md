@@ -13,3 +13,7 @@ block();
 2) 如果是全局变量直接修改不捕获  
 3)__block 修饰(不能修饰全局变量和static变量)  
 ---->1)__block 会把变量包装成一个含有isa(内容000)的结构体（NSObject对象）当然也有原先的变量了，  所以可以修改__block 的变量  
+---->2)NSMutableArray* array = [[NSMutableArray alloc] init];  
+-------block  block = ^{  
+--------------[array add:objec];  
+-------}    
