@@ -17,3 +17,4 @@ block();
 -------block  block = ^{  
 --------------[array add:objec];//这种操作是可以的：使用指针没有改变指针  
 -------}    
+三）强引用相当于copy  Blcok block =^{} ; 相当于copy  
