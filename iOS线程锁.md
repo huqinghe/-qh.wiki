@@ -22,4 +22,7 @@ os_unfair_lock_lock(&_ticketLock);
 [super __saleTicket];  
  os_unfair_lock_unlock(&_ticketLock);  
 ***
+pthread_mutex_t互斥锁    
+等待解锁的线程也会休眠  
 
+***
