@@ -42,6 +42,8 @@ pthread_mutex_t互斥锁
     pthread_mutex_init(mutex, NULL);  
     // 销毁属性.  
 //    pthread_mutexattr_destroy(&attr);  
+销毁锁   
+    pthread_mutex_destroy(&_moneyMutex);
 
 ***
 
