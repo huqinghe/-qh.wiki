@@ -25,5 +25,23 @@ os_unfair_lock_lock(&_ticketLock);
 #import <pthread.h>  
 pthread_mutex_t互斥锁     
 等待解锁的线程也会休眠  
+//    // 初始化属性  
+//    pthread_mutexattr_t attr;  
+//    pthread_mutexattr_init(&attr);  
+//    pthread_mutexattr_settype(&attr, PTHREAD_MUTEX_DEFAULT);  
+//    // 初始化锁. 
+//    pthread_mutex_init(mutex, &attr);  
+//    // 销毁属性. 
+//    pthread_mutexattr_destroy(&attr);  
+    
+// 初始化属性. 
+//    pthread_mutexattr_t attr;  
+//    pthread_mutexattr_init(&attr);  
+//    pthread_mutexattr_settype(&attr, PTHREAD_MUTEX_DEFAULT);  
+    // 初始化锁  
+    pthread_mutex_init(mutex, NULL);  
+    // 销毁属性.  
+//    pthread_mutexattr_destroy(&attr);  
 
 ***
+
