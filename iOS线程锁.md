@@ -1,7 +1,9 @@
 ***
 OSSpinLock 
-@property (assign, nonatomic) OSSpinLock lock;      
-self.lock = OS_SPINLOCK_INIT;  
+@property (assign, nonatomic) OSSpinLock lock;    
+  
+self.lock = OS_SPINLOCK_INIT; 
+ 
 OSSpinLockLock(&_lock);
 
 int oldTicketsCount = self.ticketsCount;  
