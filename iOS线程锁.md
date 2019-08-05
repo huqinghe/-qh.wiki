@@ -1,6 +1,6 @@
 ***   
 OSSpinLock   
-处于忙等状态 相当于 while(1){}    
+处于忙等状态 相当于 while(1){}占用着cpu资源    
 @property (assign, nonatomic) OSSpinLock lock;    
   
 self.lock = OS_SPINLOCK_INIT; 
