@@ -45,5 +45,5 @@ pthread_mutex_t互斥锁
 销毁锁   
     pthread_mutex_destroy(&_moneyMutex);  
 注意：PTHREAD_MUTEX_DEFAULT普通锁  
-   ：PTHREAD_MUTEX_RECURSIVE递归锁允许多次加锁    
+   ：PTHREAD_MUTEX_RECURSIVE递归锁允许同一个线程多次加锁    
 ***
