@@ -1,6 +1,6 @@
 ***   
 OSSpinLock自旋锁   
-处于忙等状态 相当于 while(1){}占用着cpu资源也就是说自己在旋转    
+处于忙等状态 相当于 while(1){}占用着cpu资源也就是说自己在旋转-->可以查看汇编语言    
 @property (assign, nonatomic) OSSpinLock lock;    
   
 self.lock = OS_SPINLOCK_INIT; 
@@ -47,3 +47,6 @@ pthread_mutex_t互斥锁
 注意：PTHREAD_MUTEX_DEFAULT普通锁  
    ：PTHREAD_MUTEX_RECURSIVE递归锁允许同一个线程多次加锁    
 ***
+
+***
+
