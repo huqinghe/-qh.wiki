@@ -17,5 +17,9 @@ OSSpinLockUnlock(&_lock);
 ***
 os_unfair_lock  
 等待解锁的线程会休眠 替换自旋锁  
+self.moneyLock = OS_UNFAIR_LOCK_INIT;  
+os_unfair_lock_lock(&_ticketLock);    
+[super __saleTicket];  
+ os_unfair_lock_unlock(&_ticketLock);  
 ***
 
