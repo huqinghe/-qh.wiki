@@ -15,4 +15,7 @@ NSLog(@"还剩%d张票 - %@", oldTicketsCount, [NSThread currentThread]);
 OSSpinLockUnlock(&_lock);  
 错在的问题  假如优先级低的线程先枷锁 优先级高的线程进来要忙等 但是由于优先级低cpu可能分配资源给线程高的线程 ，这个时候两个线程处于忙等状态 行程死锁。已经不推荐使用了.   
 ***
+os_unfair_lock  
+等待解锁的线程会休眠 替换自旋锁  
+***
 
