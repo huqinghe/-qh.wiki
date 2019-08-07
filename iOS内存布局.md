@@ -14,6 +14,5 @@
 内核区
 ***
 
-![测试图片](https://wx3.sinaimg.cn/mw690/007W72X5ly1g5r1pj7njqj30dw099jrv.jpg)
 
 高地址 
