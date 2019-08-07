@@ -1,0 +1,1 @@
+因为time是添加到RunLoop里面的，如果RunLoop处理任务过多当然就不准时了。
