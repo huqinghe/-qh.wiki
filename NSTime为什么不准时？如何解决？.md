@@ -1,9 +1,9 @@
-因为time是添加到RunLoop里面的，如果RunLoop处理任务过多当然就不准时了。  
+第一层：因为time是添加到RunLoop里面的，如果RunLoop处理任务过多当然就不准时了。  
 比如：->第一次循环 0.3秒  
 ------>第二次循环 0.9秒  
 ------>第三次循环  0.5秒  
 定时器是1秒 所以就不准时了  
-追问如何解决？  
+第二层：追问如何解决？  
 用GCD
 
 ***
@@ -34,5 +34,6 @@ void timerFire(void *param).
 {.   
     NSLog(@"2222 - %@", [NSThread currentThread]);    
 }.   
-
+第三层 如何销毁一定时器？ 
+答案是dispatch_source_t销毁后定时器自动销毁。
 ***
