@@ -35,5 +35,5 @@ void timerFire(void *param).
     NSLog(@"2222 - %@", [NSThread currentThread]);    
 }.   
 第三层 如何销毁一定时器？ 
-答案是dispatch_source_t销毁后定时器自动销毁。
+答案是dispatch_source_t销毁后定时器自动销毁,或者调用dispatch_source_cancel().
 ***
