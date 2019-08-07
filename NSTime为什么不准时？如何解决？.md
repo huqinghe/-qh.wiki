@@ -30,9 +30,9 @@
     
     self.timer = timer;  
 
-void timerFire(void *param). 
-{. 
-    NSLog(@"2222 - %@", [NSThread currentThread]);  
-}. 
+void timerFire(void *param).   
+{.   
+    NSLog(@"2222 - %@", [NSThread currentThread]);    
+}.   
 
 ***
